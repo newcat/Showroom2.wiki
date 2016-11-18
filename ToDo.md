@@ -1,0 +1,5 @@
+1. Versionsnummer hinzufügen
+2. Datum vom Projekt in der Übersicht
+3. Credits
+4. Scrollbar dauerhaft anzeigen wo möglich
+5. Allgemeine Infrastrukturinfos in den Projekten mithilfe eines Infobuttons (Mitglieder, ...)
