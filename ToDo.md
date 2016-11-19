@@ -3,5 +3,5 @@
 3. Credits
 4. Scrollbar dauerhaft anzeigen wo möglich
 5. Allgemeine Infrastrukturinfos in den Projekten mithilfe eines Infobuttons (Mitglieder, ...)
-6. Projekt hinzufügen
+6. Projekt hinzufügen  ------ in Arbeit (Jonathan)
 7. Projekttitel in der Titelbar ----- Titel läuft (Jonathan)
