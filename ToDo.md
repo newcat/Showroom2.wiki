@@ -1,7 +1,7 @@
 1. Versionsnummer hinzufügen
-2. Datum vom Projekt in der Übersicht ----- Datum läuft (Jonathan)
+2. ~~Datum vom Projekt in der Übersicht ----- Datum läuft (Jonathan)~~
 3. Credits
 4. Scrollbar dauerhaft anzeigen wo möglich
-5. Allgemeine Infrastrukturinfos in den Projekten mithilfe eines Infobuttons (Mitglieder, ...)
-6. Projekt hinzufügen  ------ in Arbeit (Jonathan)
-7. Projekttitel in der Titelbar ----- Titel läuft (Jonathan)
+5. Allgemeine Infrastrukturinfos in den Projekten mithilfe eines Infobuttons (Mitglieder, ...) **_in Arbeit (Freddy)_**
+6. Projekt hinzufügen **_in Arbeit (Jonathan)_**
+7. ~~Projekttitel in der Titelbar ----- Titel läuft (Jonathan)~~
