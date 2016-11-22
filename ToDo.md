@@ -1,6 +1,6 @@
-1. Versionsnummer hinzufügen
+1. ~~Versionsnummer hinzufügen~~
 2. ~~Datum vom Projekt in der Übersicht ----- Datum läuft (Jonathan)~~
-3. Credits
+3. ~~Credits~~
 4. ~~Scrollbar dauerhaft anzeigen wo möglich~~
 5. ~~Allgemeine Infrastrukturinfos in den Projekten mithilfe eines Infobuttons (Mitglieder, ...)~~
 6. ~~Projekt hinzufügen~~
